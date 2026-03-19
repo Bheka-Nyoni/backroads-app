@@ -1,53 +1,49 @@
-import logo from '../images/logo.svg'
-import { pageLinks, socialLinks } from '../data'
+import { pageLinks, socialLinks } from "../data";
 const Navbar = () => {
   return (
     <nav className="navbar">
-        <div className="nav-center">
-          <div className="nav-header">
-            <img src={logo} className="nav-logo" alt="backroads" />
-            <button type="button" className="nav-toggle" id="nav-toggle">
-              <i className="fas fa-bars"></i>
-            </button>
-          </div>
-          {/* <!-- left this comment on purpose --> */}
-          <ul className="nav-links" id="nav-links">
-            {pageLinks.map((link) => {
-              return (
+      <div className="nav-center">
+        <div className="nav-header">
+          <h2 className="nav-logo" style={{ margin: 0 }}>
+            W<span style={{ color: "var(--clr-orange)" }}>Q</span>T
+          </h2>
+          <button type="button" className="nav-toggle" id="nav-toggle">
+            <i className="fas fa-bars"></i>
+          </button>
+        </div>
+        {/* <!-- left this comment on purpose --> */}
+        <ul className="nav-links" id="nav-links">
+          {pageLinks.map((link) => {
+            return (
               <li key={link.id}>
                 <a href={link.href} className="nav-link" rel="noreferrer">
                   {link.text}
                 </a>
               </li>
-              )
-            })}
+            );
+          })}
+        </ul>
 
-            
-          </ul>
+        <ul className="nav-icons">
+          {socialLinks.map((link) => {
+            const { id, href, icon } = link;
+            return (
+              <li key={id}>
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="nav-icon"
+                >
+                  <i className={icon}></i>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </nav>
+  );
+};
 
-          <ul className="nav-icons">
-            
-            {socialLinks.map((link) => {
-              const { id, href, icon } = link
-              return (
-                <li key={id}>
-              <a
-                href={href}
-                target="_blank"
-                rel="noreferrer"
-                className="nav-icon"
-              >
-                <i className={icon}></i>
-              </a>
-            </li>
-              )})}
-        
-        
-          </ul>
-        </div>
-      </nav>
-
-  )
-}
-
-export default Navbar
+export default Navbar;

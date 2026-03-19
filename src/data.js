@@ -1,9 +1,9 @@
-import tour1 from './images/tour-1.jpeg'
-import tour2 from './images/tour-2.jpeg'
-import tour3 from './images/tour-3.jpeg'
-import tour4 from './images/tour-4.jpeg'
-import tour5 from './images/tour-5.jpeg'
-import tour6 from './images/tour-6.jpeg'
+import tour1 from "./images/tour-1.jpeg";
+import tour2 from "./images/tour-2.jpeg";
+import tour3 from "./images/tour-3.jpeg";
+import tour4 from "./images/tour-4.jpeg";
+import tour5 from "./images/tour-5.jpeg";
+import tour6 from "./images/tour-6.jpeg";
 
 export const pageLinks = [
   { id: 1, href: "#home", text: "home" },
@@ -13,47 +13,64 @@ export const pageLinks = [
 ];
 
 export const socialLinks = [
-  { id: 1, href: "https://www.facebook.com", icon: "fab fa-facebook" },
-  { id: 2, href: "https://www.twitter.com", icon: "fab fa-twitter" },
-  { id: 3, href: "https://bheka.free.nf/", icon: "fab fa-squarespace" },
+  {
+    id: 1,
+    href: "https://www.facebook.com/profile.php?id=61565053935235",
+    icon: "fab fa-facebook",
+  },
+  { id: 2, href: "https://x.com/Bheka_Nyoni", icon: "fa-brands fa-x-twitter" },
+  {
+    id: 3,
+    href: "https://github.com/Bheka-Nyoni",
+    icon: "fa-brands fa-github",
+  },
+  {
+    id: 4,
+    href: "https://www.linkedin.com/in/nyoni-bheka/",
+    icon: "fa-brands fa-linkedin",
+  },
+  { id: 5, href: "https://bheka.free.nf/", icon: "fab fa-squarespace" },
 ];
 
 export const services = [
-  { id: 1, 
-    icons: "fas fa-wallet fa-fw", 
-    title: "saving money", 
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, officia." 
-},
-  { id: 2, 
-    icons: "fas fa-tree fa-fw", 
-    title: "endless hiking", 
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, officia." 
-},
-  { id: 3, 
-    icons: "fas fa-socks fa-fw", 
-    title: "amazing comfort", 
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, officia." 
-},
+  {
+    id: 1,
+    icons: "fas fa-wallet fa-fw",
+    title: "saving money",
+    text: "Experience premium adventures without breaking the bank. We offer unbeatable prices for unforgettable journeys.",
+  },
+  {
+    id: 2,
+    icons: "fas fa-tree fa-fw",
+    title: "endless hiking",
+    text: "Explore breathtaking trails and hidden paths. Our expertly curated routes are designed to awaken your inner explorer.",
+  },
+  {
+    id: 3,
+    icons: "fas fa-socks fa-fw",
+    title: "amazing comfort",
+    text: "Rest easy after a thrilling day out. We guarantee top-tier accommodations so you always wake up refreshed and ready.",
+  },
 ];
 
 export const tours = [
   {
     id: 1,
     img: tour1,
-    date: "august 26th, 2026",
+    date: "August 26th, 2026",
     title: "Tibet Adventure",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
-    location: "china",
+    text: "Breathe in the crisp mountain air as you traverse the awe-inspiring landscapes of the Himalayas. Discover ancient monasteries, vibrant local cultures, and the spiritual heart of the 'Roof of the World' on this unforgettable high-altitude trek.",
+    location: "China",
     duration: "6 days",
     price: 2100,
   },
   {
     id: 2,
     img: tour2,
-    date: "october 11th, 2026",
-    title: "best of java",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
-    location: "indonesia",
+    date: "October 11th, 2026",
+    title: "Best of Java",
+    text: "Journey through the emerald heart of Indonesia. From the magnificent sunrise over Mount Bromo to the ancient, intricate stupas of Borobudur, this expedition perfectly blends thrilling volcanic hikes with deep cultural immersion.",
+    location: "Indonesia",
     duration: "11 days",
     price: 1400,
   },
@@ -61,18 +78,18 @@ export const tours = [
     id: 3,
     img: tour3,
     date: "April 15th, 2026",
-    title: "explore hong kong",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
-    location: "hong kong",
+    title: "Explore Hong Kong",
+    text: "Dive into a mesmerizing world where towering neon skyscrapers meet lush mountain peaks. Cruise Victoria Harbour, sample world-class street food, and experience the electric pulse of a city that never sleeps.",
+    location: "Hong Kong",
     duration: "8 days",
     price: 5000,
   },
   {
     id: 4,
     img: tour4,
-    date: "september 15th, 2026",
-    title: "Explore Wild Life",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
+    date: "September 15th, 2026",
+    title: "Explore Wildlife",
+    text: "Experience the ultimate safari in the untamed heart of the savanna. Track the legendary Big Five, sleep under a canopy of Southern stars, and witness the raw, breathtaking majesty of nature in one of the world's premier wildlife destinations.",
     location: "South Africa",
     duration: "10 days",
     price: 3000,
@@ -81,8 +98,8 @@ export const tours = [
     id: 5,
     img: tour5,
     date: "November 15th, 2026",
-    title: "The beauty of Equus quagga",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
+    title: "The Beauty of Equus Quagga",
+    text: "Follow the thundering hooves of the great plains zebra across the vast Serengeti. This short but spectacular safari puts you front and center for one of nature's most stunning displays of wildlife and survival.",
     location: "Tanzania",
     duration: "2 days",
     price: 3100,
@@ -91,8 +108,8 @@ export const tours = [
     id: 6,
     img: tour6,
     date: "December 15th, 2026",
-    title: "Explore the Greatness of Taj Mahal",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
+    title: "Greatness of the Taj Mahal",
+    text: "Step back in time and witness the ultimate monument to love. Marvel at the intricate marble architecture as it glows in the morning sun, and immerse yourself in the rich, vibrant history of India's most iconic masterpiece.",
     location: "India",
     duration: "4 days",
     price: 7000,
